@@ -1,0 +1,14 @@
+streamlit
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-ollama
+chromadb
+sentence-transformers
+pypdf
+docx2txt
+openai-whisper
+pytesseract
+Pillow
+torch
+ollama
