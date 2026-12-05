@@ -1,4 +1,4 @@
-# GyanSync — Local Multimodal RAG & Quiz Assistant
+# GyanSync — Local Multimodal RAG & AI Learning Assistant
 
 A privacy-focused web application built with **Python**, **Streamlit**, **LangChain**, and **Ollama** that turns your documents, audio lectures, and images into an interactive knowledge base. It runs 100% locally on your machine with multi-format OCR/transcription, source-filtered semantic search, and automated multiple-choice quiz generation.
 
